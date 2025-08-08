@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+    color: rgb(0, 1, 2);
+    text-align: center;
+    font-size: larger;
+}
+
+header{
+    background-image:url(/home/gokul/Desktop/cowbullgame/cowbull.jpg);
+    background-color: rgb(12, 206, 240);
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 0%;
+    padding-top: 2%;
+    padding-bottom: 5%;
+    
+}
+
+header h1{
+    padding-top: 4%;
+}
+
+.discription{
+    background-color: rgb(221, 96, 12);
+    margin-top: 2%;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 2%;
+  
+
+}
+
+input{
+    background-color: rgb(231, 233, 233);
+
+    color: rgb(0, 0, 0);
+    size: 50%;
+    padding-top: 0%;
+    padding-left: 2%;
+    padding-right:2%;
+    text-size-adjust: 20%;
+    text-align: center;
+    font-size-adjust: none;
+    font-weight: 900;
+    font-size: larger;
+}
+
+button{
+    background-color: rgb(167, 167, 167);
+    margin-top: 2%;
+    font-weight: 700;
+    font-size: medium;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-top: 1%;
+    text-align: center;
+    padding-bottom: 1%;
+    margin-left: 20%;
+
+}
+
+h4 p{
+    text-align: left;
+    margin-top: 2%;
+    margin-left: 10%;
+    margin-right: 10%;
+    margin-bottom: 2%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+.table table-bordered{
+    table-layout: auto;
+    border-color: black;
+    text-align: center;
+
+}
+
+.center-table {
+         display: flex;
+         justify-content: center;
+         margin-top: 50px;
+        }
+        h3 {
+             margin: 0;
+        }
+
+h2{
+    text-align: center;
+
+}
+
+.container-xxl{
+    text-align: center;
+}
+
+.center{
+    text-align: center;
+}
+
+
+
+.def{
+    text-align: center;
+    box-shadow: inset;
+    background-color: beige;
+}
